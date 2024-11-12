@@ -31,7 +31,7 @@ On successfull login, you will recieve the sessionName along with the various pr
 
 ## **Operations**
 
-**Describe**
+## **Describe**
 
 This operation provides Metadata of a given module such as record-permissions, blocks, field configuration etc..
 
@@ -1271,7 +1271,7 @@ Array(
 
 
 
-**ListTypes**
+## **ListTypes**
 
 This operation will provide you list of all the Modules to which the authenticated user has access to.
 
@@ -1279,7 +1279,7 @@ _GET endpoint/listtypes_
 
 While using client libraries use the doList operation.
 
-**Create**
+## **Create**
 
 this operation is used to create records into the CRM.
 
@@ -1291,7 +1291,7 @@ element=convert_into_json_string ({field1: value1, field2=value2})
 While using the client libraries use the doCreate operation with the module name and the JSON encoded field name => field value map.
 
 
-**Retrieve**
+## **Retrieve**
 
 This operation is used to fetch a particular record by its id.
 
@@ -1382,7 +1382,7 @@ Array(
 
 
 
-**Update**
+## **Update**
 
 This operation is used to update the values of a particular Record.
 Note: it is required that all the Mandatory fields are included in the request, if a Mandatory field is not included the API call would throw an exception. And the values of the fields which were not included remain as it is.
@@ -1590,7 +1590,7 @@ Response:
 
 
 
-**Revise**
+## **Revise**
 
 Revise operation is similar to the update operations but with two differences:
 1. You can send only the fields which you want to update
